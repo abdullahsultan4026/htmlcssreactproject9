@@ -1,0 +1,33 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #537D96;
+}
+
+#container {
+  height: 300px;
+  width: 550px;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: white;
+}
+
+#para1 {
+  font-size: 22px;
+  margin-left: 40px;
+  margin-top: 15px;
+}
+
+#para2 {
+  margin-left: 40px;
+  width: 450px;
+  /* border-top-color: black; */
+  content: 80px;
+}
